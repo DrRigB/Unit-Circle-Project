@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unit Circle Fill Challenge</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="game-container">
+    <header class="game-header">
+      <p class="made-by">Made by Rigdon Windsor</p>
+      <h1>Unit Circle Fill Challenge</h1>
+      <p class="subtitle">Place each value where it belongs • Angles inside, radians close, coordinates outside</p>
+      <div class="mode-toggle">
+        <button class="mode-btn active" data-mode="study">Study</button>
+        <button class="mode-btn" data-mode="completed">Completed</button>
+      </div>
+      <div class="stats">
+        <span class="stat correct">Filled: <strong id="correct-count">0</strong></span>
+        <span class="stat needed">Goal: <strong id="goal-count">64</strong></span>
+      </div>
+    </header>
+
+    <main class="game-main">
+      <aside class="value-bank-sidebar">
+        <div class="build-track">
+          <span class="build-label">Progress</span>
+          <div class="build-bar">
+            <div class="build-fill" id="build-progress"></div>
+          </div>
+        </div>
+        <div class="value-bank">
+          <p class="bank-label">Click a value, then click an empty box</p>
+          <div class="bank-section">
+            <span class="bank-section-title">Degrees</span>
+            <div class="value-chips" id="value-bank-degrees"></div>
+          </div>
+          <div class="bank-section">
+            <span class="bank-section-title">Radians</span>
+            <div class="value-chips" id="value-bank-radians"></div>
+          </div>
+          <div class="bank-section">
+            <span class="bank-section-title">Coordinates</span>
+            <div class="value-chips" id="value-bank-coords"></div>
+          </div>
+        </div>
+      </aside>
+
+      <section class="circle-section">
+        <div class="circle-wrapper">
+          <div class="unit-circle" id="circle-container"></div>
+        </div>
+      </section>
+
+      <aside class="reward-section">
+        <div class="reward-reveal" id="reward-reveal">
+          <div class="reward-inner">
+            <img src="dog-hat.gif" alt="Reward" class="reward-image">
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <div class="victory-modal" id="victory-modal">
+      <div class="victory-content">
+        <div class="trophy-celebration">🏆</div>
+        <h2>Circle Complete!</h2>
+        <p>You've placed every value correctly. You've mastered the unit circle!</p>
+        <button class="btn-play-again" id="play-again-btn">Play Again</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/quiz-data.js"></script>
+  <script src="js/circle.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
